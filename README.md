@@ -1,16 +1,18 @@
-## Hi there 👋
+## Hi, I'm Imteyaz 👋
 
-<!--
-**Imteyaz-428/Imteyaz-428** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+🎓 B.Tech CSE (AI/ML) student  
+💻 Practicing Data Structures & Algorithms in C++  
+📊 Learning Data Science And Machine Learning with Python  
+🎯 Actively preparing for internships
 
-Here are some ideas to get you started:
+### Skills
+- C++
+- Python
+- Data Structures & Algorithms
+- NumPy, Pandas
+- Git & GitHub
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+### What I'm Working On
+- Solving LeetCode problems daily
+- Strengthening DSA fundamentals
+- Building Data Science And Machine Learning projects
