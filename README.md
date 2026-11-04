@@ -21,7 +21,7 @@
 
 ## 👨‍💻 About Me
 
-- 🎓 B.Tech in **Computer Science and Engineering** at **Galgotias College of Engineering and Technology**, affiliated with AKTU.
+- 🎓 B.Tech in **Artificial Intelligence And Machine Learning** at **Galgotias College of Engineering and Technology**, affiliated with AKTU.
 - 📊 Current CGPA: **8.09**
 - 💻 Focused on **AI Engineering, Backend Development, and Software Development**.
 - 🧠 Solved **450+ problems on LeetCode** and continuously improving my problem-solving skills.
