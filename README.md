@@ -227,9 +227,9 @@ An end-to-end machine learning application that predicts house prices in Gurgaon
 
 **Contest Statistics**
 
-- Contest Rating: 1,646
-- Contests Attended: 20
-- Global Percentile: Top 19.01%
+- Contest Rating: 1751
+- Contests Attended: 23
+- Global Percentile: Top 10.05%
 - LeetCode Badges: 7
 
 📌 *Statistics based on my LeetCode profile screenshot from November 4, 2026. Check my profile for the latest figures.*
